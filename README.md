@@ -71,7 +71,7 @@ jobs:
 
 | Name | Type | Default | Description |
 | --- | --- | --- | --- |
-| `python-version` | string | `'3.14'` | Python version passed to `astral-sh/setup-uv` |
+| `python-version` | string | `'3.15'` | Python version passed to `astral-sh/setup-uv` |
 | `enable-xenon` | boolean | `false` | Adds `--xenon` flag to the `check_lint` job for cyclomatic complexity enforcement |
 
 [invoke-lint]: https://github.com/yukihiko-shinoda/invoke-lint
